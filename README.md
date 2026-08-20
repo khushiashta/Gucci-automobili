@@ -1,36 +1,135 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Gucci Automobili
 
-## Getting Started
+A luxury automotive landing page concept imagining **Gucci as an exclusive Italian automobile house**.
 
-First, run the development server:
+Designed with a strong editorial and fashion-inspired aesthetic, the experience combines luxury automotive design, Italian craftsmanship, refined typography, and subtle motion to create a premium single-page experience.
+
+> **An icon in motion.**
+
+## ✦ Overview
+
+Gucci Automobili is a conceptual reinterpretation of the Gucci brand beyond fashion — into the world of high-end Italian automobiles.
+
+The website is designed as a **single-page luxury experience**, focusing on storytelling, visual hierarchy, typography, and restrained interactions rather than complex functionality.
+
+The fictional flagship automobile featured on the website is:
+
+**GUCCI AUTOMOBILI 01**
+
+* 4.7L V8
+* 320 HP
+* 5-Speed Transmission
+* Limited production of 67 units
+* €420,000
+
+## ✦ Sections
+
+### 01 — The Hero
+
+A cinematic introduction to Gucci Automobili with a minimal luxury-focused navigation experience.
+
+### The Journey
+
+Introduces the idea and philosophy behind Gucci entering the world of automotive design.
+
+### 02 — The Automobile
+
+The centerpiece of the website featuring the Gucci Automobili 01, specifications, limited production details, pricing, and a private viewing CTA.
+
+### 03 — The House
+
+A visual exploration of Italian craftsmanship, combining editorial typography with a supporting image and brand storytelling.
+
+### 04 — Private Commission
+
+The closing section of the experience, designed as a luxury catalogue-style invitation for a private viewing.
+
+## ✦ Tech Stack
+
+* **Next.js**
+* **React**
+* **Tailwind CSS**
+* **Framer Motion**
+* **Next/Image**
+
+## ✦ Design Direction
+
+The visual language takes inspiration from:
+
+* Italian luxury
+* High-fashion editorial layouts
+* Automotive photography
+* Minimal typography
+* Deep burgundy and warm ivory tones
+* Large serif headlines
+* Subtle motion and transitions
+* Generous whitespace
+
+The goal was to create something that feels **exclusive, sophisticated, and intentionally restrained**.
+
+## ✦ Getting Started
+
+Clone the repository:
+
+```bash
+git clone <your-repository-url>
+```
+
+Navigate into the project:
+
+```bash
+cd <project-folder>
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## ✦ Project Structure
 
-## Learn More
+```text
+.
+├── app/
+│   ├── page.js
+│   └── ...
+│
+├── components/
+│   ├── Navbar.jsx
+│   ├── Hero.jsx
+│   ├── Journey.jsx
+│   ├── Car.jsx
+│   ├── House.jsx
+│   └── Commission.jsx
+│
+├── public/
+│   └── images/
+│
+├── package.json
+└── README.md
+```
 
-To learn more about Next.js, take a look at the following resources:
+## ✦ Concept
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+**Gucci Automobili 01** is a fictional concept created for a web design project.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The automobile, specifications, pricing, production numbers, and brand extension presented on this website are **conceptual and not an official Gucci product or announcement**.
 
-## Deploy on Vercel
+## ✦ License
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+This project is a personal/conceptual web design project.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Gucci and related trademarks belong to their respective owners.
